@@ -1,0 +1,20 @@
+[
+  {
+    "question": "Which command is used to display the current working directory?",
+    "answers": [
+      { "text": "pwd", "is_correct": true },
+      { "text": "ls", "is_correct": false },
+      { "text": "cd", "is_correct": false },
+      { "text": "whoami", "is_correct": false }
+    ]
+  },
+  {
+    "question": "How do you create an empty file named 'testfile.txt'?",
+    "answers": [
+      { "text": "touch testfile.txt", "is_correct": true },
+      { "text": "mkdir testfile.txt", "is_correct": false },
+      { "text": "create testfile.txt", "is_correct": false },
+      { "text": "mkfile testfile.txt", "is_correct": false }
+    ]
+  }
+]
