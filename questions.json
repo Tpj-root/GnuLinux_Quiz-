@@ -1,20 +1,2859 @@
 [
   {
-    "question": "Which command is used to display the current working directory?",
+    "question": "Linux is",
     "answers": [
-      { "text": "pwd", "is_correct": true },
-      { "text": "ls", "is_correct": false },
-      { "text": "cd", "is_correct": false },
-      { "text": "whoami", "is_correct": false }
+      {
+        "text": "Kernel",
+        "is_correct": true
+      },
+      {
+        "text": "Operating system",
+        "is_correct": false
+      },
+      {
+        "text": "Network protocol",
+        "is_correct": false
+      },
+      {
+        "text": "Programming Language",
+        "is_correct": false
+      }
     ]
   },
   {
-    "question": "How do you create an empty file named 'testfile.txt'?",
+    "question": "Open source means you have access to the ________________ and can modify it.",
     "answers": [
-      { "text": "touch testfile.txt", "is_correct": true },
-      { "text": "mkdir testfile.txt", "is_correct": false },
-      { "text": "create testfile.txt", "is_correct": false },
-      { "text": "mkfile testfile.txt", "is_correct": false }
+      {
+        "text": "Source code",
+        "is_correct": true
+      },
+      {
+        "text": "Program",
+        "is_correct": false
+      },
+      {
+        "text": "Project funding",
+        "is_correct": false
+      },
+      {
+        "text": "GNU",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "Linux founded by",
+    "answers": [
+      {
+        "text": "Richard Stallman",
+        "is_correct": false
+      },
+      {
+        "text": "Linus Torvalds",
+        "is_correct": true
+      },
+      {
+        "text": "Bill Gates",
+        "is_correct": false
+      },
+      {
+        "text": "Steve Jobs",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "CLI stands for",
+    "answers": [
+      {
+        "text": "Command line interface",
+        "is_correct": true
+      },
+      {
+        "text": "Common line interface",
+        "is_correct": false
+      },
+      {
+        "text": "Control line interface",
+        "is_correct": false
+      },
+      {
+        "text": "Commands line interface",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "GNU stands for",
+    "answers": [
+      {
+        "text": "Gnu’s not Unix",
+        "is_correct": true
+      },
+      {
+        "text": "Graphical User interface",
+        "is_correct": false
+      },
+      {
+        "text": "Graphical net User",
+        "is_correct": false
+      },
+      {
+        "text": "Gnu’s next Unix",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "GNU created by",
+    "answers": [
+      {
+        "text": "Linus Torvalds",
+        "is_correct": false
+      },
+      {
+        "text": "Steve jobs",
+        "is_correct": false
+      },
+      {
+      "text": "Richard Stallman",
+        "is_correct": true
+      },
+      {
+        "text": "Bill gates",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "Linux is primarily written in which language?",
+    "answers": [
+      {
+        "text": "C++",
+        "is_correct": false
+      },
+      {
+        "text": "perl",
+        "is_correct": false
+      },
+      {
+        "text": "bash",
+        "is_correct": false
+      },
+      {
+        "text": "C",
+        "is_correct": true
+      },
+      {
+        "text": "Python",
+        "is_correct": false
+      },
+      {
+        "text": "Assembly Language",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "Who develop GNU?",
+    "answers": [
+      {
+        "text": "Linus Torvalds",
+        "is_correct": false
+      },
+      {
+        "text": "Ken Thompson",
+        "is_correct": false
+      },
+      {
+        "text": "Richard Stallman",
+        "is_correct": true
+      },
+      {
+        "text": "Gary Arlen Killdall",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What linux command is used to list all files and folders",
+    "answers": [
+      {
+        "text": "l",
+        "is_correct": true
+      },
+      {
+        "text": "list",
+        "is_correct": false
+      },
+      {
+        "text": "ls",
+        "is_correct": false
+      },
+      {
+        "text": "All of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What linux command can list out all the current active login user name?",
+    "answers": [
+      {
+        "text": "w",
+        "is_correct": false
+      },
+      {
+        "text": "whoami",
+        "is_correct": false
+      },
+      {
+        "text": "who",
+        "is_correct": false
+      },
+      {
+        "text": "All of the above",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "question": "GNU is written in which language",
+    "answers": [
+      {
+        "text": "C and Lisp programming language",
+        "is_correct": true
+      },
+      {
+        "text": "Perl",
+        "is_correct": false
+      },
+      {
+        "text": "Bash",
+        "is_correct": false
+      },
+      {
+        "text": "C++",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "Linux Commands are case sensitive",
+    "answers": [
+      {
+        "text": "True",
+        "is_correct": true
+      },
+      {
+        "text": "False",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "In Linux, 'pwd' stands for",
+    "answers": [
+      {
+        "text": "Present Working Directory",
+        "is_correct": false
+      },
+      {
+        "text": "Current Working Directory",
+        "is_correct": false
+      },
+      {
+        "text": "Print Working Directory",
+        "is_correct": true
+      },
+      {
+        "text": "Personal Working Directory",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To display hostname, what linux command is used?",
+    "answers": [
+      {
+        "text": "Hostname",
+        "is_correct": false
+      },
+      {
+        "text": "Host",
+        "is_correct": false
+      },
+      {
+        "text": "Name",
+        "is_correct": false
+      },
+      {
+        "text": "hostname",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "question": "cd - change directory, what Linux command is used to change current directory to parent directory",
+    "answers": [
+      {
+        "text": "cd -",
+        "is_correct": false
+      },
+      {
+        "text": "cd ..",
+        "is_correct": true
+      },
+      {
+        "text": "cd ~",
+        "is_correct": false
+      },
+      {
+        "text": "cd..",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What linux command is used to switch back to the previous directory?",
+    "answers": [
+      {
+        "text": "cd -",
+        "is_correct": true
+      },
+      {
+        "text": "cd ..",
+        "is_correct": false
+      },
+      {
+        "text": "cd ~",
+        "is_correct": false
+      },
+      {
+        "text": "cd --",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What linux command displays the current month command?",
+    "answers": [
+      {
+        "text": "C",
+        "is_correct": false
+      },
+      {
+        "text": "cal",
+        "is_correct": true
+      },
+      {
+        "text": "Cal",
+        "is_correct": false
+      },
+      {
+        "text": "Calc",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What Linux command is used to display the file type?",
+    "answers": [
+      {
+        "text": "file",
+        "is_correct": true
+      },
+      {
+        "text": "book",
+        "is_correct": false
+      },
+      {
+        "text": "folder",
+        "is_correct": false
+      },
+      {
+        "text": "type",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To display just file type in brief mode, What linux command is used?",
+    "answers": [
+      {
+        "text": "$ file -b Hello.txt $ file -b Hello.class $ file -b Hello.java",
+        "is_correct": true
+      },
+      {
+        "text": "$ file -c Hello.txt $ file -c Hello.class $ file -c Hello.java",
+        "is_correct": false
+      },
+      {
+        "text": "$ file -f Hello.txt $ file -f Hello.class $ file -f Hello.java",
+        "is_correct": false
+      },
+      {
+        "text": "$ file -l Hello.txt $ file -l Hello.class $ file -l Hello.java",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To display all files’s file type, What Linux command is used?",
+    "answers": [
+      {
+        "text": "$ file *",
+        "is_correct": true
+      },
+      {
+        "text": "$ file ^",
+        "is_correct": false
+      },
+      {
+        "text": "$ file #",
+        "is_correct": false
+      },
+      {
+        "text": "$ file @",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which character is known as root directory?",
+    "answers": [
+      {
+        "text": "$",
+        "is_correct": false
+      },
+      {
+        "text": "&",
+        "is_correct": false
+      },
+      {
+        "text": "/",
+        "is_correct": true
+      },
+      {
+        "text": "*",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "Linux command to create a directory?",
+    "answers": [
+      {
+        "text": "MKdir",
+        "is_correct": false
+      },
+      {
+        "text": "mkdir",
+        "is_correct": true
+      },
+      {
+        "text": "mkd",
+        "is_correct": false
+      },
+      {
+        "text": "mk",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What command clears your contents of terminal display?",
+    "answers": [
+      {
+        "text": "clr",
+        "is_correct": false
+      },
+      {
+        "text": "clear",
+        "is_correct": true
+      },
+      {
+        "text": "Clear",
+        "is_correct": false
+      },
+      {
+        "text": "clrscr",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What Linux command is used to transfer files or directories to different directory?",
+    "answers": [
+      {
+        "text": "move",
+        "is_correct": false
+      },
+      {
+        "text": "export",
+        "is_correct": false
+      },
+      {
+        "text": "mv",
+        "is_correct": true
+      },
+      {
+        "text": "replace",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What Linux command allows to change his/her own password?",
+    "answers": [
+      {
+        "text": "pwd",
+        "is_correct": false
+      },
+      {
+        "text": "password",
+        "is_correct": false
+      },
+      {
+        "text": "passwd",
+        "is_correct": true
+      },
+      {
+        "text": "pass",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What Linux command can be used to create a file \"test.txt\"",
+    "answers": [
+      {
+        "text": "create \"test.txt\"",
+        "is_correct": false
+      },
+      {
+        "text": "build \"test.txt\"",
+        "is_correct": false
+      },
+      {
+        "text": "touch \"test.txt\"",
+        "is_correct": true
+      },
+      {
+        "text": "mkfile \"test.txt\"",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What key combinations allows to clear the terminal in Linux shell?",
+    "answers": [
+      {
+        "text": "Ctrl + E",
+        "is_correct": false
+      },
+      {
+        "text": "Ctrl + A",
+        "is_correct": false
+      },
+      {
+        "text": "Ctrl + L",
+        "is_correct": true
+      },
+      {
+        "text": "Ctrl + T",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What is the topmost level directory(/) in Linux called?",
+    "answers": [
+      {
+        "text": "home",
+        "is_correct": false
+      },
+      {
+        "text": "head",
+        "is_correct": false
+      },
+      {
+        "text": "root",
+        "is_correct": true
+      },
+      {
+        "text": "trunck",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "I am lost and don't know where i am, what Linux command is used to find where i am in the system?",
+    "answers": [
+      {
+        "text": "cd ..",
+        "is_correct": false
+      },
+      {
+        "text": "pwd",
+        "is_correct": true
+      },
+      {
+        "text": "cd --",
+        "is_correct": false
+      },
+      {
+        "text": "cd ~",
+        "is_correct": false
+      },
+      {
+        "text": "pmd",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which 2 Linux commands is to show last 10 entries from the list of commands used since the start of the terminal session?",
+    "answers": [
+      {
+        "text": "list 10 or list | tail",
+        "is_correct": false
+      },
+      {
+        "text": "history 10 or history | 10",
+        "is_correct": false
+      },
+      {
+        "text": "history 10 or history | tail",
+        "is_correct": true
+      },
+      {
+        "text": "list 10 or list | 10",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To display the list of Linux commands used since the start of the terminal session?",
+    "answers": [
+      {
+        "text": "ls",
+        "is_correct": false
+      },
+      {
+        "text": "list",
+        "is_correct": false
+      },
+      {
+        "text": "history",
+        "is_correct": true
+      },
+      {
+        "text": "head",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To show first 10 entries from the list of commands used since the start of terminal session?",
+    "answers": [
+      {
+        "text": "history start",
+        "is_correct": false
+      },
+      {
+        "text": "history | head",
+        "is_correct": true
+      },
+      {
+        "text": "history head 10",
+        "is_correct": false
+      },
+      {
+        "text": "history | head 10",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What command is used to remove a particular command(6th command since the start of the terminal session) from history.",
+    "answers": [
+      {
+        "text": "history -d 6",
+        "is_correct": true
+      },
+      {
+        "text": "history | head",
+        "is_correct": false
+      },
+      {
+        "text": "history head 10",
+        "is_correct": false
+      },
+      {
+        "text": "history | head 10",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To display all files filetypes in a particular directory, What Linux command is used?",
+    "answers": [
+      {
+        "text": "file /sample/*",
+        "is_correct": true
+      },
+      {
+        "text": "file /sample/@",
+        "is_correct": false
+      },
+      {
+        "text": "file /sample/$",
+        "is_correct": false
+      },
+      {
+        "text": "file /sample/^",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To display the file type of files in specific range, What Linux command is used?",
+    "answers": [
+      {
+        "text": "file [a -I]$",
+        "is_correct": false
+      },
+      {
+        "text": "file [a -i]*",
+        "is_correct": true
+      },
+      {
+        "text": "file [a -I]^",
+        "is_correct": false
+      },
+      {
+        "text": "file [a -I]&",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To display Manual page for a specific command (say ' ls ' list command)?",
+    "answers": [
+      {
+        "text": "manual ls",
+        "is_correct": false
+      },
+      {
+        "text": "man -ls",
+        "is_correct": false
+      },
+      {
+        "text": "manual -ls",
+        "is_correct": false
+      },
+      {
+        "text": "man ls",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "question": "To display line of text \"Reincarnation\"",
+    "answers": [
+      {
+        "text": "display \"Reincarnation\"",
+        "is_correct": false
+      },
+      {
+        "text": "show \"Reincarnation\"",
+        "is_correct": false
+      },
+      {
+        "text": "echo \"Reincarnation\"",
+        "is_correct": true
+      },
+      {
+        "text": "print \"Reincarnation\"",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "How to view mime type of files in a directory using 'file' Linux command, 'sample' is directory name.",
+    "answers": [
+      {
+        "text": "file -i /sample/* or file --mime /sample/*",
+        "is_correct": true
+      },
+      {
+        "text": "file -m /sample/* or file --mime /sample/*",
+        "is_correct": false
+      },
+      {
+        "text": "file -t /sample/* or file --mime /sample/*",
+        "is_correct": false
+      },
+      {
+        "text": "file -d /sample/* or file --mime /sample/*",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What Linux command is used to exit from the shell?",
+    "answers": [
+      {
+        "text": "end",
+        "is_correct": false
+      },
+      {
+        "text": "quit",
+        "is_correct": false
+      },
+      {
+        "text": "exit",
+        "is_correct": true
+      },
+      {
+        "text": "break",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "By pressing_________ will also quit the shell.",
+    "answers": [
+      {
+        "text": "CTRL + A",
+        "is_correct": false
+      },
+      {
+        "text": "CTRL + L",
+        "is_correct": false
+      },
+      {
+        "text": "CTRL + Q",
+        "is_correct": false
+      },
+      {
+        "text": "CTRL + D",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "question": "The file or directory starts with period . And .. is called",
+    "answers": [
+      {
+        "text": "Regular files",
+        "is_correct": false
+      },
+      {
+        "text": "Hidden",
+        "is_correct": true
+      },
+      {
+        "text": "link",
+        "is_correct": false
+      },
+      {
+        "text": "Socket",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To show hidden files on Linux using ls",
+    "answers": [
+      {
+        "text": "ls -a",
+        "is_correct": false
+      },
+      {
+        "text": "ls -A",
+        "is_correct": false
+      },
+      {
+        "text": "ls --all",
+        "is_correct": false
+      },
+      {
+        "text": "ls --almost-all",
+        "is_correct": false
+      },
+      {
+        "text": "All of the above",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "question": "To view file type inside compressed files using 'file' Linux command?",
+    "answers": [
+      {
+        "text": "$ file -s Rafah.tar.xz",
+        "is_correct": false
+      },
+      {
+        "text": "$ file -t Rafah.tar.xz",
+        "is_correct": false
+      },
+      {
+        "text": "$ file -c Rafah.tar.xz",
+        "is_correct": false
+      },
+      {
+        "text": "$ file -z Rafah.tar.xz",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "question": "Which Linux command is used to change file Timestamp?",
+    "answers": [
+      {
+        "text": "$ cat",
+        "is_correct": false
+      },
+      {
+        "text": "$ echo",
+        "is_correct": false
+      },
+      {
+        "text": "$ touch",
+        "is_correct": true
+      },
+      {
+        "text": "$ file",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To Create an Empty File, What Linux command is used?",
+    "answers": [
+      {
+        "text": "$ cat Rafah.txt",
+        "is_correct": false
+      },
+      {
+        "text": "$ touch Rafah.txt",
+        "is_correct": true
+      },
+      {
+        "text": "$ echo \"Rafah.txt\"",
+        "is_correct": false
+      },
+      {
+        "text": "$ file Rafah.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To Avoid Creating New File, What Linux command is used?",
+    "answers": [
+      {
+        "text": "$ touch -a Rafah.txt",
+        "is_correct": false
+      },
+      {
+        "text": "$ touch -b Rafah.txt",
+        "is_correct": false
+      },
+      {
+        "text": "$ touch -c Rafah.txt",
+        "is_correct": true
+      },
+      {
+        "text": "$ touch -d Rafah.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To change or update the last access or modification times of a file \"Rafah\", What Linux command is used.",
+    "answers": [
+      {
+        "text": "$ touch -a Rafah",
+        "is_correct": true
+      },
+      {
+        "text": "$ touch -m Rafah",
+        "is_correct": false
+      },
+      {
+        "text": "$ touch -c Rafah",
+        "is_correct": false
+      },
+      {
+        "text": "$ touch -d Rafah",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To Change File Modification Time of a file \"Rafah\", What Linux command is used?",
+    "answers": [
+      {
+        "text": "$ touch -a Rafah",
+        "is_correct": false
+      },
+      {
+        "text": "$ touch -m Rafah",
+        "is_correct": true
+      },
+      {
+        "text": "$ touch -c Rafah",
+        "is_correct": false
+      },
+      {
+        "text": "$ touch -d Rafah",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To list the files in long format (more information about files)",
+    "answers": [
+      {
+        "text": "ls -long",
+        "is_correct": false
+      },
+      {
+        "text": "ls -l",
+        "is_correct": true
+      },
+      {
+        "text": "ls -li",
+        "is_correct": false
+      },
+      {
+        "text": "ls -list",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To list all the files in long format including hidden files, ls -la or ls -l -a is used",
+    "answers": [
+      {
+        "text": "True",
+        "is_correct": true
+      },
+      {
+        "text": "False",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What Linux command is used to print the kernel name?",
+    "answers": [
+      {
+        "text": "uname -s",
+        "is_correct": true
+      },
+      {
+        "text": "kernel",
+        "is_correct": false
+      },
+      {
+        "text": "print kernel",
+        "is_correct": false
+      },
+      {
+        "text": "uname -l",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To print the Processor type, which command is used?",
+    "answers": [
+      {
+        "text": "uname -a",
+        "is_correct": false
+      },
+      {
+        "text": "uname -l",
+        "is_correct": false
+      },
+      {
+        "text": "uname -s",
+        "is_correct": false
+      },
+      {
+        "text": "uname -p",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "question": "To print the operating system, which command is used?",
+    "answers": [
+      {
+        "text": "uname -i",
+        "is_correct": false
+      },
+      {
+        "text": "uname -s",
+        "is_correct": false
+      },
+      {
+        "text": "uname -o",
+        "is_correct": true
+      },
+      {
+        "text": "uname -m",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To print the network hostname, which command is used?",
+    "answers": [
+      {
+        "text": "uname -h",
+        "is_correct": false
+      },
+      {
+        "text": "uname -i",
+        "is_correct": false
+      },
+      {
+        "text": "uname -n",
+        "is_correct": true
+      },
+      {
+        "text": "uname -l",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What Linux command will display number of lines, number of words, and numnber of bytes of a file (Sample.txt)?",
+    "answers": [
+      {
+        "text": "count Sample.txt",
+        "is_correct": false
+      },
+      {
+        "text": "words Sample.txt",
+        "is_correct": false
+      },
+      {
+        "text": "wc Sample.txt",
+        "is_correct": true
+      },
+      {
+        "text": "w Sample.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What Linux command is used to count the number of lines of a file \"Sample.txt\"",
+    "answers": [
+      {
+        "text": "wc -a Sample.txt",
+        "is_correct": false
+      },
+      {
+        "text": "wc -l Sample.txt",
+        "is_correct": true
+      },
+      {
+        "text": "wc -c Sample.txt",
+        "is_correct": false
+      },
+      {
+        "text": "wc -m Sample.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To display number of words of a file(Sample.txt), what command is used?",
+    "answers": [
+      {
+        "text": "wc -w Sample.txt",
+        "is_correct": true
+      },
+      {
+        "text": "wc -l Sample.txt",
+        "is_correct": false
+      },
+      {
+        "text": "wc -c Sample.txt",
+        "is_correct": false
+      },
+      {
+        "text": "wc -m Sample.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What Linux command is used to count the number of bytes and characters?",
+    "answers": [
+      {
+        "text": "wc -n Sample.txt",
+        "is_correct": false
+      },
+      {
+        "text": "wc -l Sample.txt",
+        "is_correct": false
+      },
+      {
+        "text": "wc -c Sample.txt or wc -m Sample.txt",
+        "is_correct": true
+      },
+      {
+        "text": "wc -b Sample.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What is the command to serach for the specific text within files?",
+    "answers": [
+      {
+        "text": "locate",
+        "is_correct": false
+      },
+      {
+        "text": "find",
+        "is_correct": false
+      },
+      {
+        "text": "grep",
+        "is_correct": true
+      },
+      {
+        "text": "fetch",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What Linux command is used to locate a file by its name or extension?",
+    "answers": [
+      {
+        "text": "locate",
+        "is_correct": true
+      },
+      {
+        "text": "find",
+        "is_correct": true
+      },
+      {
+        "text": "list",
+        "is_correct": false
+      },
+      {
+        "text": "All of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To Use the time stamp of a file \"Hi.txt \" to \"Hello.txt\". What Linux command is used?",
+    "answers": [
+      {
+        "text": "$ touch -r Hello.txt Hi.txt",
+        "is_correct": true
+      },
+      {
+        "text": "$ touch -a Hello.txt Hi.txt",
+        "is_correct": false
+      },
+      {
+        "text": "$ touch -t Hello.txt Hi.txt",
+        "is_correct": false
+      },
+      {
+        "text": "$ touch -m Hello.txt Hi.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "An alternative of find command?",
+    "answers": [
+      {
+        "text": "whereis",
+        "is_correct": false
+      },
+      {
+        "text": "locate",
+        "is_correct": true
+      },
+      {
+        "text": "gps",
+        "is_correct": false
+      },
+      {
+        "text": "Locate",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which command is used to copy files in Linux?",
+    "answers": [
+      {
+        "text": "cp",
+        "is_correct": true
+      },
+      {
+        "text": "mv",
+        "is_correct": false
+      },
+      {
+        "text": "rm",
+        "is_correct": false
+      },
+      {
+        "text": "ls",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "How do you enter insert mode in Vim(Text editor)?",
+    "answers": [
+      {
+        "text": "Insert 'v'",
+        "is_correct": false
+      },
+      {
+        "text": "Insert 'i'",
+        "is_correct": true
+      },
+      {
+        "text": "Insert 'm'",
+        "is_correct": false
+      },
+      {
+        "text": "Insert 'e'",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which command in Vim save changes and exits the editor?",
+    "answers": [
+      {
+        "text": ":w",
+        "is_correct": false
+      },
+      {
+        "text": ":q!",
+        "is_correct": false
+      },
+      {
+        "text": ":wq",
+        "is_correct": true
+      },
+      {
+        "text": "exit",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To Explicitly Set the Access and Modification times of a file \"Results\", what Linux command is used?",
+    "answers": [
+      {
+        "text": "touch -c -t 06061800 Results",
+        "is_correct": true
+      },
+      {
+        "text": "touch -a -m 06061800 Results",
+        "is_correct": false
+      },
+      {
+        "text": "touch -m -a 06061800 Results",
+        "is_correct": false
+      },
+      {
+        "text": "touch -a -t 06061800 Results",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which command in Vim (Text editor) will save the file but do not exit?",
+    "answers": [
+      {
+        "text": "[esc]:+:q!",
+        "is_correct": false
+      },
+      {
+        "text": "[esc]:+:w",
+        "is_correct": true
+      },
+      {
+        "text": "[esc]:+:wq",
+        "is_correct": false
+      },
+      {
+        "text": "[esc]:+:exit",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which command in Vim(Text editor) will quit from the file witout saving?",
+    "answers": [
+      {
+        "text": "[esc]:+:q!",
+        "is_correct": true
+      },
+      {
+        "text": "[esc]:+:w",
+        "is_correct": false
+      },
+      {
+        "text": "[esc]:+:x",
+        "is_correct": false
+      },
+      {
+        "text": "[esc]:+:wq",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which symbol represents the user's home directory?",
+    "answers": [
+      {
+        "text": "~",
+        "is_correct": true
+      },
+      {
+        "text": "/",
+        "is_correct": false
+      },
+      {
+        "text": "@",
+        "is_correct": false
+      },
+      {
+        "text": "#",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "The \"sudo\" command stands for?",
+    "answers": [
+      {
+        "text": "su",
+        "is_correct": false
+      },
+      {
+        "text": "super user does",
+        "is_correct": false
+      },
+      {
+        "text": "super user do",
+        "is_correct": true
+      },
+      {
+        "text": "super do",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which Linux command is used to see the available disk space in each of the partitions in your system?",
+    "answers": [
+      {
+        "text": "disk",
+        "is_correct": false
+      },
+      {
+        "text": "disk space",
+        "is_correct": false
+      },
+      {
+        "text": "available",
+        "is_correct": false
+      },
+      {
+        "text": "df",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "question": "How many types of users are in Linux?",
+    "answers": [
+      {
+        "text": "2",
+        "is_correct": false
+      },
+      {
+        "text": "3",
+        "is_correct": true
+      },
+      {
+        "text": "4",
+        "is_correct": false
+      },
+      {
+        "text": "5",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To reverse lines characterwise? What Linux command is used?",
+    "answers": [
+      {
+        "text": "char Gratitude.txt",
+        "is_correct": false
+      },
+      {
+        "text": "rev Gratitude.txt",
+        "is_correct": true
+      },
+      {
+        "text": "character Gratitude.txt",
+        "is_correct": false
+      },
+      {
+        "text": "reverse Gratitude.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "The directory is a type of file?",
+    "answers": [
+      {
+        "text": "Yes",
+        "is_correct": true
+      },
+      {
+        "text": "No",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What does FSF stands for?",
+    "answers": [
+      {
+        "text": "File Server First",
+        "is_correct": false
+      },
+      {
+        "text": "First Server First",
+        "is_correct": false
+      },
+      {
+        "text": "Free Software File",
+        "is_correct": false
+      },
+      {
+        "text": "Free Software Foundation",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "question": "What linux command is used to remove sections from each line of files?",
+    "answers": [
+      {
+        "text": "remove",
+        "is_correct": false
+      },
+      {
+        "text": "cut",
+        "is_correct": true
+      },
+      {
+        "text": "copy",
+        "is_correct": false
+      },
+      {
+        "text": "mv",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To print out a list of all environment variables(Variables contain values necessary to set up a shell environment), what command is used?",
+    "answers": [
+      {
+        "text": "environment",
+        "is_correct": false
+      },
+      {
+        "text": "env",
+        "is_correct": true
+      },
+      {
+        "text": "variable",
+        "is_correct": false
+      },
+      {
+        "text": "var",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What Linux command is used to sort a file(File.txt), arranging records in a particular order?",
+    "answers": [
+      {
+        "text": "sort File.txt",
+        "is_correct": true
+      },
+      {
+        "text": "sorting File.txt",
+        "is_correct": false
+      },
+      {
+        "text": "arrange File.txt",
+        "is_correct": false
+      },
+      {
+        "text": "order File.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What Linux command is used to sort multiple files(File1.txt, File2.txt) arranging the orders in a particular order?",
+    "answers": [
+      {
+        "text": "sort File1.txt, File2.txt",
+        "is_correct": true
+      },
+      {
+        "text": "sorting File1.txt, File2.txt",
+        "is_correct": false
+      },
+      {
+        "text": "arrange File.1txt, File2.txt",
+        "is_correct": false
+      },
+      {
+        "text": "order File1.txt, File2.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What Linux command is used to sort the file(Festivals.txt) in reverse order?",
+    "answers": [
+      {
+        "text": "sort -c Festivals.txt",
+        "is_correct": false
+      },
+      {
+        "text": "sort -u Festivals.txt",
+        "is_correct": false
+      },
+      {
+        "text": "sort -m Festivals.txt",
+        "is_correct": false
+      },
+      {
+        "text": "sort -r Festivals.txt",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "question": "What Linux command is used to sort the file(Festivals.txt) in reverse order?",
+    "answers": [
+      {
+        "text": "sort -c Festivals.txt",
+        "is_correct": false
+      },
+      {
+        "text": "sort -u Festivals.txt",
+        "is_correct": true
+      },
+      {
+        "text": "sort -m Festivals.txt",
+        "is_correct": false
+      },
+      {
+        "text": "sort -r Festivals.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What Linux command read from standard input and write to standard output and files?",
+    "answers": [
+      {
+        "text": "cat",
+        "is_correct": false
+      },
+      {
+        "text": "tee",
+        "is_correct": true
+      },
+      {
+        "text": "tac",
+        "is_correct": false
+      },
+      {
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What Linux command is used to filter out repeated lines in a file \"UniqueElements.txt\"",
+    "answers": [
+      {
+        "text": "filter UniqueElements.txt",
+        "is_correct": false
+      },
+      {
+        "text": "unique UniqueElements.txt",
+        "is_correct": false
+      },
+      {
+        "text": "uniq UniqueElements.txt",
+        "is_correct": true
+      },
+      {
+        "text": "repeat UniqueElements.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What uniq(filter out repeated lines) Linux command is used to print only unique lines of a file \"UniqueElements.txt\" ?",
+    "answers": [
+      {
+        "text": "uniq -f UniqueElements.txt",
+        "is_correct": false
+      },
+      {
+        "text": "uniq -u UniqueElements.txt",
+        "is_correct": true
+      },
+      {
+        "text": "uniq -c UniqueElements.txt",
+        "is_correct": false
+      },
+      {
+        "text": "uniq -d UniqueElements.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What uniq(filter out repeated lines)Linux command is used to prefix lines by the number of occurrences of a file\" UniqueElements.txt\"?",
+    "answers": [
+      {
+        "text": "uniq -o UniqueElements.txt",
+        "is_correct": false
+      },
+      {
+        "text": "uniq -p UniqueElements.txt",
+        "is_correct": false
+      },
+      {
+        "text": "uniq -c UniqueElements.txt",
+        "is_correct": true
+      },
+      {
+        "text": "uniq -d UniqueElements.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What Linux command is used to display user's login name?",
+    "answers": [
+      {
+        "text": "logname",
+        "is_correct": false
+      },
+      {
+        "text": "whoami",
+        "is_correct": false
+      },
+      {
+        "text": "who",
+        "is_correct": false
+      },
+      {
+        "text": "w",
+        "is_correct": false
+      },
+      {
+        "text": "All of the above",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "question": "tee - read from standard input and write to standard output and files. To append a line of text \"Good Morning!\" to a file \"Demo .txt\". What Linux command is used?",
+    "answers": [
+      {
+        "text": "echo \" Good Morning! \" | tee Demo.txt",
+        "is_correct": true
+      },
+      {
+        "text": "echo \" Good Morning! \" @ tee Demo.txt",
+        "is_correct": false
+      },
+      {
+        "text": "echo \" Good Morning! \" $ tee Demo.txt",
+        "is_correct": false
+      },
+      {
+        "text": "echo \" Good Morning! \" & tee Demo.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "tee - read from standard input and write to standard output and files. To append a line of text \"Good Morning!\" to Multiple files \"Demo .txt\" , \"Demo1.txt\". What Linux command is used?",
+    "answers": [
+      {
+        "text": "echo \" Good Morning! \" | tee Demo.txt Demo1.txt",
+        "is_correct": true
+      },
+      {
+        "text": "echo \" Good Morning! \" @ tee Demo.txt Demo1.txt",
+        "is_correct": false
+      },
+      {
+        "text": "echo \" Good Morning! \" $ tee Demo.txt Demo1.txt",
+        "is_correct": false
+      },
+      {
+        "text": "echo \" Good Morning! \" & tee Demo.txt Demo1.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What linux command used format all the words in a single line present in the given file \" Summer.txt\" Hi Welcome to Summer, Mango season!",
+    "answers": [
+      {
+        "text": "format Summer.txt",
+        "is_correct": false
+      },
+      {
+        "text": "fmt Summer.txt",
+        "is_correct": true
+      },
+      {
+        "text": "line Summer.txt",
+        "is_correct": false
+      },
+      {
+        "text": "lineformat Summer.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "'fmt' Linux command is text formatter, reformats each paragraph in the files. what linus command makes one space between space & 2 spaces after sentence. \"SummerCool.txt\" Hi, Welcome to Summer.Stay cool. Be sure to stay hydrated.",
+    "answers": [
+      {
+        "text": "fmt -f SummerCool.txt",
+        "is_correct": false
+      },
+      {
+        "text": "fmt -u SummerCool.txt",
+        "is_correct": true
+      },
+      {
+        "text": "fmt -s SummerCool.txt",
+        "is_correct": false
+      },
+      {
+        "text": "fmt -a SummerCool.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "'fmt' Linux command is text formatter, reformats each paragraph in the files. what linus command is used to split long lines, but don’t refill them? \"SummerCool.txt\" Hi, Welcome to Summer.Stay cool. Be sure to stay hydrated.",
+    "answers": [
+      {
+        "text": "fmt -f SummerCool.txt",
+        "is_correct": false
+      },
+      {
+        "text": "fmt -u SummerCool.txt",
+        "is_correct": false
+      },
+      {
+        "text": "fmt -s SummerCool.txt",
+        "is_correct": true
+      },
+      {
+        "text": "fmt -a SummerCool.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What Linux command is used for numbering lines, accepting input either from a file or from STDIN(Standard Input stream)?",
+    "answers": [
+      {
+        "text": "ln",
+        "is_correct": false
+      },
+      {
+        "text": "nl",
+        "is_correct": true
+      },
+      {
+        "text": "filenl",
+        "is_correct": false
+      },
+      {
+        "text": "numberline",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "' nl ' Linux command used to display a file with line numbers, what linux command is used to display all line numbers including empty lines. \"greetings.txt\" 1 Hi 2 Everyone, 3 Good Morning! 4",
+    "answers": [
+      {
+        "text": "nl -b a greetings.txt",
+        "is_correct": true
+      },
+      {
+        "text": "nl -e a greetings.txt",
+        "is_correct": false
+      },
+      {
+        "text": "nl -l a greetings.txt",
+        "is_correct": false
+      },
+      {
+        "text": "nl -h a greetings.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "' nl ' Linux command used to display a file with line numbers, what linux command is used to make line number increment at each line. ex: Increment each line by 2. \"greetings.txt\" 1 Hi 3 Everyone, 5 Good Morning!",
+    "answers": [
+      {
+        "text": "nl -i 2 greetings.txt",
+        "is_correct": true
+      },
+      {
+        "text": "nl -b 2 greetings.txt",
+        "is_correct": false
+      },
+      {
+        "text": "nl -a 2 greetings.txt",
+        "is_correct": false
+      },
+      {
+        "text": "nl -l 2 greetings.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "' nl ' Linux command used to display a file with line numbers, what linux command is used to make starting line number different.ex: Line number starts from 10 \"greetings.txt\" 10 Hi 11 Everyone, 12 Good Morning!",
+    "answers": [
+      {
+        "text": "nl -v 10 greetings.txt",
+        "is_correct": true
+      },
+      {
+        "text": "nl -s 10 greetings.txt",
+        "is_correct": false
+      },
+      {
+        "text": "nl -u 10 greetings.txt",
+        "is_correct": false
+      },
+      {
+        "text": "nl -b 10 greetings.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "' nl ' Linux command used to display a file with line numbers, what linux command is used to to add a string after line numbers \"greetings.txt\" 1 - Hi 2 - Everyone, 3 - Good Morning!",
+    "answers": [
+      {
+        "text": "nl -v \"-\" greetings.txt",
+        "is_correct": false
+      },
+      {
+        "text": "nl -s \"-\" greetings.txt",
+        "is_correct": true
+      },
+      {
+        "text": "nl -u \"-\" greetings.txt",
+        "is_correct": false
+      },
+      {
+        "text": "nl -c \"-\" greetings.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What Linux command is used to print files in reverse?",
+    "answers": [
+      {
+        "text": "cat poster.txt",
+        "is_correct": false
+      },
+      {
+        "text": "tac poster.txt",
+        "is_correct": true
+      },
+      {
+        "text": "rev poster.txt",
+        "is_correct": false
+      },
+      {
+        "text": "reverse poster.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What Linux command is used to show a listing of last logged in users?",
+    "answers": [
+      {
+        "text": "logname",
+        "is_correct": false
+      },
+      {
+        "text": "last",
+        "is_correct": true
+      },
+      {
+        "text": "loglast",
+        "is_correct": false
+      },
+      {
+        "text": "log",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "\" last \" and \" lastlog \" Linux command displays information regarding user logins and currently logged in user. \" lastlog \" command will indiacate users never logged in details also.",
+    "answers": [
+      {
+        "text": "True",
+        "is_correct": true
+      },
+      {
+        "text": "False",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What Linux command is used to translate and/or delete characters from stdin input and writes to stdout?",
+    "answers": [
+      {
+        "text": "rt",
+        "is_correct": false
+      },
+      {
+        "text": "tr",
+        "is_correct": true
+      },
+      {
+        "text": "de",
+        "is_correct": false
+      },
+      {
+        "text": "in",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "Which is a stream editor for filtering and transforming text?",
+    "answers": [
+      {
+        "text": "des",
+        "is_correct": false
+      },
+      {
+        "text": "sed",
+        "is_correct": true
+      },
+      {
+        "text": "str",
+        "is_correct": false
+      },
+      {
+        "text": "fil",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "tee - read from standard input and write to standard output and file. To redirect output of one command to another command. What Linux Command is used? Example.txt \" Good Morning Everyone!\"",
+    "answers": [
+      {
+        "text": "$ cat Example.txt | tee Demo.txt | grep \"Everyone!\"",
+        "is_correct": true
+      },
+      {
+        "text": "$ cat Example.txt | tee Demo.txt @ grep \"Everyone!\"",
+        "is_correct": false
+      },
+      {
+        "text": "$ cat Demo.txt | tee Example.txt | grep \"Everyone!\"",
+        "is_correct": false
+      },
+      {
+        "text": "$ cat Example.txt $ tee Demo.txt | grep \"Everyone!\"",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "What Linux commnads prints lines that match patterns?",
+    "answers": [
+      {
+        "text": "sed",
+        "is_correct": false
+      },
+      {
+        "text": "tr",
+        "is_correct": false
+      },
+      {
+        "text": "grep",
+        "is_correct": true
+      },
+      {
+        "text": "fmt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To search for a String \"for\" in a single file?",
+    "answers": [
+      {
+        "text": "sed \"for\" cause.txt",
+        "is_correct": false
+      },
+      {
+        "text": "tr \"for\" cause.txt",
+        "is_correct": false
+      },
+      {
+        "text": "grep \"for\" cause.txt",
+        "is_correct": true
+      },
+      {
+        "text": "fmt \"for\" cause.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "'tr' Linux command is used to translate and/or delete characters from stdin input and writes to stdout. To change all lowercase letters in the text to uppercase and viceversa Ex- HeatWave.txt \"Stay cool, Stay Hydrated, Prevent Heat Illness, Stay Informed\"",
+    "answers": [
+      {
+        "text": "cat HeatWave.txt | tr [:lower:] [:upper:]",
+        "is_correct": true
+      },
+      {
+        "text": "cat HeatWave.txt | tr [:low:] [:up:]",
+        "is_correct": false
+      },
+      {
+        "text": "cat HeatWave.txt | tr [:l:] [:u:]",
+        "is_correct": false
+      },
+      {
+        "text": "cat HeatWave.txt | tr [:-l:] [:-u:]",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "'tr' Linux command is used to change all lowercase letters in the text to uppercase and viceversa command. To save the results written to stdout in a file \"PrecautionsHeatWave.txt\"",
+    "answers": [
+      {
+        "text": "cat HeatWave.txt | tr [:lower:] [:upper:] > PrecautionsHeatWave.txt",
+        "is_correct": true
+      },
+      {
+        "text": "cat HeatWave.txt | tr [:low:] [:up:] > PrecautionsHeatWave.txt",
+        "is_correct": false
+      },
+      {
+        "text": "cat HeatWave.txt | tr [:l:] [:u:] > PrecautionsHeatWave.txt",
+        "is_correct": false
+      },
+      {
+        "text": "cat HeatWave.txt | tr [:-l:] [:-u:] > PrecautionsHeatWave.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "grep - print lines that match patterns, To check for the given string\"for\" in multiple files?",
+    "answers": [
+      {
+        "text": "$ grep \"for\" cause.txt Express.txt",
+        "is_correct": true
+      },
+      {
+        "text": "$ grep -i \"for\" cause.txt Express.txt",
+        "is_correct": false
+      },
+      {
+        "text": "$ grep -u \"for\" cause.txt Express.txt",
+        "is_correct": false
+      },
+      {
+        "text": "$ grep -a \"for\" cause.txt Express.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "grep - print lines that match patterns, To search case insensitive using grep? What Linux command is used?",
+    "answers": [
+      {
+        "text": "$ grep -i \"for\" Express.txt",
+        "is_correct": true
+      },
+      {
+        "text": "$ grep -s \"for\" Express.txt",
+        "is_correct": false
+      },
+      {
+        "text": "$ grep -u \"for\" Express.txt",
+        "is_correct": false
+      },
+      {
+        "text": "$ grep -a \"for\" Express.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "tr - is used to translate and/or delete characters from stdin input and writes to stdout. To delete characters and remove spaces. ex- cat Greeting.txt \"G ood Mor ning\"",
+    "answers": [
+      {
+        "text": "cat Greeting.txt | tr -d ' '",
+        "is_correct": true
+      },
+      {
+        "text": "cat Greeting.txt | tr -s ' '",
+        "is_correct": false
+      },
+      {
+        "text": "cat Greeting.txt | tr -c ' '",
+        "is_correct": false
+      },
+      {
+        "text": "cat Greeting.txt | tr -r ' '",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "tr - is used to translate and/or delete characters from stdin input and writes to stdout. To remove repeated characters in a sequence. ex- cat Greeting.txt \"Good Morning!!!\"",
+    "answers": [
+      {
+        "text": "cat Greeting.txt | tr -d ' '",
+        "is_correct": false
+      },
+      {
+        "text": "cat Greeting.txt | tr -s ' '",
+        "is_correct": true
+      },
+      {
+        "text": "cat Greeting.txt | tr -c ' '",
+        "is_correct": false
+      },
+      {
+        "text": "cat Greeting.txt | tr -r ' '",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "tr - is used to translate and/or delete characters from stdin input and writes to stdout. To remove all the non-digit characters? ex:cat ContactNumber.txt \"My phone number is 123456789\"",
+    "answers": [
+      {
+        "text": "cat ContactNumber.txt | tr -cd[:digit:]",
+        "is_correct": true
+      },
+      {
+        "text": "cat ContactNumber.txt | tr -l[:digit:]",
+        "is_correct": false
+      },
+      {
+        "text": "cat ContactNumber.txt | tr -c[:digit:]",
+        "is_correct": false
+      },
+      {
+        "text": "cat ContactNumber.txt | tr -a[:digit:]",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "tr - is used to translate and/or delete characters from stdin input and writes to stdout. To break a single line of words (sentence) into multiple lines.",
+    "answers": [
+      {
+        "text": "echo \"Today is Labour Day\" | tr \" \" \"\\n\"",
+        "is_correct": true
+      },
+      {
+        "text": "echo \"Today is Labour Day\" | tr \" \" \"\\l\"",
+        "is_correct": false
+      },
+      {
+        "text": "echo \"Today is Labour Day\" | tr \" \" \"\\s\"",
+        "is_correct": false
+      },
+      {
+        "text": "echo \"Today is Labour Day\" | tr \" \" \"\\d\"",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "tr - is used to translate and/or delete characters from stdin input and writes to stdout. To translate multiple lines of words into a single sentence.",
+    "answers": [
+      {
+        "text": "tr \"\\n\" \" \" < LabourDay.txt",
+        "is_correct": true
+      },
+      {
+        "text": "tr \"\\l\" \" \" < LabourDay.txt",
+        "is_correct": false
+      },
+      {
+        "text": "tr \"\\d\" \" \" < LabourDay.txt",
+        "is_correct": false
+      },
+      {
+        "text": "tr \"\\s\" \" \" < LabourDay.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To translate single character using 'tr' Linux command, for instance, \"p\" into “ 2 ”.",
+    "answers": [
+      {
+        "text": "cat Parenting.txt | tr \"p\" \"2\"",
+        "is_correct": true
+      },
+      {
+        "text": "cat Parenting.txt | tr -t \"p\" \"2\"",
+        "is_correct": false
+      },
+      {
+        "text": "cat Parenting.txt | tr -c \"p\" \"2\"",
+        "is_correct": false
+      },
+      {
+        "text": "cat Parenting.txt | tr -d \"p\" \"2\"",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "The option -t is useful in truncating a search pattern using tr Linux command.",
+    "answers": [
+      {
+        "text": "GNULQnux",
+        "is_correct": true
+      },
+      {
+        "text": "GNULQnuQ",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "grep - print lines that match patterns, To check for full words using grep,What linux commands is used?",
+    "answers": [
+      {
+        "text": "$ grep -iw \"life\" Luxuries.txt",
+        "is_correct": true
+      },
+      {
+        "text": "$ grep -i \"life\" Luxuries.txt",
+        "is_correct": false
+      },
+      {
+        "text": "$ grep -d \"life\" Luxuries.txt",
+        "is_correct": false
+      },
+      {
+        "text": "$ grep -u \"life\" Luxuries.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To search in all files recursively using grep for a particular word \"life\". What Linux command is used?",
+    "answers": [
+      {
+        "text": "$ grep -r \"life\" *",
+        "is_correct": true
+      },
+      {
+        "text": "$ grep -i \"life\" *",
+        "is_correct": false
+      },
+      {
+        "text": "$ grep -d \"life\" *",
+        "is_correct": false
+      },
+      {
+        "text": "$ grep -u \"life\" *",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To count the number of matches in a file \"Luxuries.txt\" using grep, What Linux Command is used?",
+    "answers": [
+      {
+        "text": "$ grep -c life Luxuries.txt",
+        "is_correct": true
+      },
+      {
+        "text": "$ grep -i life Luxuries.txt",
+        "is_correct": false
+      },
+      {
+        "text": "$ grep -d life Luxuries.txt",
+        "is_correct": false
+      },
+      {
+        "text": "$ grep -u life Luxuries.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To join file horizontally( parallel merging) with default delimiter as tab ex: cat Greetings.txt \"Hi everyone Good Morning\" . cat heatwave.txt \"Stay cool, Stay Hydrated, Prevent Heat Illness, Stay Informed\". What Linux command is used?",
+    "answers": [
+      {
+        "text": "merge",
+        "is_correct": false
+      },
+      {
+        "text": "join",
+        "is_correct": false
+      },
+      {
+        "text": "paste",
+        "is_correct": true
+      },
+      {
+        "text": "glue",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To merge two files in parallel with delimiter as any character. ex: delimiter \" | \", 2 files - Greetings.txt, Gratitude.txt. What linux command is used?",
+    "answers": [
+      {
+        "text": "paste -d \"|\" Greetings.txt, Gratitude.txt",
+        "is_correct": false
+      },
+      {
+        "text": "paste -s \"|\" Greetings.txt, Gratitude.txt",
+        "is_correct": false
+      },
+      {
+        "text": "paste -m \"|\" Greetings.txt, Gratitude.txt",
+        "is_correct": false
+      },
+      {
+        "text": "paste -c \"|\" Greetings.txt, Gratitude.txt",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "question": "To paste one file at a time instead of in parallel, What Linux command is used?",
+    "answers": [
+      {
+        "text": "paste -d Gratitude.txt",
+        "is_correct": false
+      },
+      {
+        "text": "paste -s Gratitude.txt",
+        "is_correct": true
+      },
+      {
+        "text": "paste -p Gratitude.txt",
+        "is_correct": false
+      },
+      {
+        "text": "paste -m Gratitude.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To merge the contents of a file \" Gratitude.txt\" in a column using 'paste' Linux command",
+    "answers": [
+      {
+        "text": "paste - - < Gratitude.txt",
+        "is_correct": false
+      },
+      {
+        "text": "paste - - - < Gratitude.txt",
+        "is_correct": false
+      },
+      {
+        "text": "paste - - - < Gratitude.txt",
+        "is_correct": false
+      },
+      {
+        "text": "All of the above",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "question": "grep - print lines that match patterns, To find out how many lines that does not match the pattern, What Linux command is used?",
+    "answers": [
+      {
+        "text": "grep -v -c life Luxuries.txt",
+        "is_correct": true
+      },
+      {
+        "text": "grep -d -c life Luxuries.txt",
+        "is_correct": false
+      },
+      {
+        "text": "grep -s -c life Luxuries.txt",
+        "is_correct": false
+      },
+      {
+        "text": "grep -n -c life Luxuries.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "grep - print lines that match patterns, To show line number while displaying the output using grep, What Linux command is used?",
+    "answers": [
+      {
+        "text": "grep -n \"life\" Luxuries.txt",
+        "is_correct": true
+      },
+      {
+        "text": "grep -c \"life\" Luxuries.txt",
+        "is_correct": false
+      },
+      {
+        "text": "grep -v \"life\" Luxuries.txt",
+        "is_correct": false
+      },
+      {
+        "text": "grep -s \"life\" Luxuries.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "grep - print lines that match patterns, To display the number of MP3 files, . jpeg, .txt files present in a directory",
+    "answers": [
+      {
+        "text": "ls /home/kumari/Downloads | grep -c .jpeg",
+        "is_correct": true
+      },
+      {
+        "text": "ls /home/kumari/Documents | grep -n .jpeg",
+        "is_correct": false
+      },
+      {
+        "text": "ls /home/kumari/Documents | grep -s .jpeg",
+        "is_correct": false
+      },
+      {
+        "text": "ls /home/kumari/Documents | grep -v .jpeg",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "$ ping ILUGC.in ctrl + z $ ping kaniyam.com ctrl + z $ ping kanchilugc.wordpresscom ctrl + z $ ping vglug.com ctrl + z $ ping fshm.org ctrl + z What Linux command is used to list the jobs that you are running in the background and in the foreground?",
+    "answers": [
+      {
+        "text": "jobs",
+        "is_correct": true
+      },
+      {
+        "text": "occupation",
+        "is_correct": false
+      },
+      {
+        "text": "profession",
+        "is_correct": false
+      },
+      {
+        "text": "work",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To View a range of lines of a document using 'sed' Linux command?",
+    "answers": [
+      {
+        "text": "sed -n '3,7d' sedView.txt",
+        "is_correct": false
+      },
+      {
+        "text": "sed -n '3,7p' sedView.txt",
+        "is_correct": true
+      },
+      {
+        "text": "sed -p '3,7d' sedView.txt",
+        "is_correct": false
+      },
+      {
+        "text": "sed -d '3,7p' sedView.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To View the entire file except a given range using 'sed' Linux command?",
+    "answers": [
+      {
+        "text": "sed '1,2p' sedView.txt",
+        "is_correct": false
+      },
+      {
+        "text": "sed '1,2d' sedView.txt",
+        "is_correct": true
+      },
+      {
+        "text": "sed '1,2c' sedView.txt",
+        "is_correct": false
+      },
+      {
+        "text": "sed '1,2n' sedView.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To Insert a blank line in files. What 'sed' Linux command is used?",
+    "answers": [
+      {
+        "text": "sed S sedSpace.txt",
+        "is_correct": false
+      },
+      {
+        "text": "sed B sedSpace.txt",
+        "is_correct": false
+      },
+      {
+        "text": "sed G sedSpace.txt",
+        "is_correct": true
+      },
+      {
+        "text": "sed I sedSpace.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To Insert two blank line in files. What 'sed' Linux command is used?",
+    "answers": [
+      {
+        "text": "sed 'S;S' sedSpace.txt",
+        "is_correct": false
+      },
+      {
+        "text": "sed 'B;B' sedSpace.txt",
+        "is_correct": false
+      },
+      {
+        "text": "sed 'G;G' sedSpace.txt",
+        "is_correct": true
+      },
+      {
+        "text": "sed 'I;I' sedSpace.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "jobs - used to list the jobs that you are running in the background and in the foreground, What Linux command is used to display jobs with process id?",
+    "answers": [
+      {
+        "text": "$ jobs -p",
+        "is_correct": false
+      },
+      {
+        "text": "$ jobs -d",
+        "is_correct": false
+      },
+      {
+        "text": "$ jobs -l",
+        "is_correct": true
+      },
+      {
+        "text": "$ jobs -r",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To View a range of lines of a document using 'sed' Linux command? ex: cat sedView.txt 1. 2. 3.When the going gets tough, 4.put one foot 5.in front of the other and 6.just keep going. 7.Don't give up. 8. a.sed -n '3,7d' sedView.txt b.sed -n '3,7p' sedView.txt c.sed -p '3,7d' sedView.txt d.sed -d '3,7p' sedView.txt Correct answer: b Output: 3.When the going gets tough, 4.put one foot 5.in front of the other and 6.just keep going. 7.Don't give up.",
+    "answers": [
+      {
+        "text": "sed -n '3,7d' sedView.txt",
+        "is_correct": false
+      },
+      {
+        "text": "sed -n '3,7p' sedView.txt",
+        "is_correct": true
+      },
+      {
+        "text": "sed -p '3,7d' sedView.txt",
+        "is_correct": false
+      },
+      {
+        "text": "sed -d '3,7p' sedView.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To View the entire file except a given range using 'sed' Linux command? ex: cat sedView.txt 1. 2. 3.When the going gets tough, 4.put one foot 5.in front of the other and 6.just keep going. 7.Don't give up. 8. a.sed '1,2p' sedView.txt b.sed '1,2d' sedView.txt c.sed '1,2c' sedView.txt d.sed '1,2n' sedView.txt Correct answer: b Output: 3.When the going gets tough, 4.put one foot 5.in front of the other and 6.just keep going. 7.Don't give up. 8.",
+    "answers": [
+      {
+        "text": "sed '1,2p' sedView.txt",
+        "is_correct": false
+      },
+      {
+        "text": "sed '1,2d' sedView.txt",
+        "is_correct": true
+      },
+      {
+        "text": "sed '1,2c' sedView.txt",
+        "is_correct": false
+      },
+      {
+        "text": "sed '1,2n' sedView.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To Insert a blank line in files. What 'sed' Linux command is used? Ex: cat sedSpace.txt 1.The only way 2.to do great work 3.is to love 4.what you do.",
+    "answers": [
+      {
+        "text": "sed S sedSpace.txt",
+        "is_correct": false
+      },
+      {
+        "text": "sed B sedSpace.txt",
+        "is_correct": false
+      },
+      {
+        "text": "sed G sedSpace.txt",
+        "is_correct": true
+      },
+      {
+        "text": "sed I sedSpace.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To Insert two blank line in files. What 'sed' Linux command is used? Ex: cat sedSpace.txt 1.The only way 2.to do great work 3.is to love 4.what you do.",
+    "answers": [
+      {
+        "text": "sed 'S;S' sedSpace.txt",
+        "is_correct": false
+      },
+      {
+        "text": "sed 'B;B' sedSpace.txt",
+        "is_correct": false
+      },
+      {
+        "text": "sed 'G;G' sedSpace.txt",
+        "is_correct": true
+      },
+      {
+        "text": "sed 'I;I' sedSpace.txt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "jobs - used to list the jobs that you are running in the background and in the foreground, What Linux command is used to display jobs with process id?",
+    "answers": [
+      {
+        "text": "$ jobs -p",
+        "is_correct": false
+      },
+      {
+        "text": "$ jobs -d",
+        "is_correct": false
+      },
+      {
+        "text": "$ jobs -l",
+        "is_correct": true
+      },
+      {
+        "text": "$ jobs -r",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "question": "To view file type inside compressed files using 'file' Linux command?",
+    "answers": [
+      {
+        "text": "$ file -s Rafah.tar.xz",
+        "is_correct": false
+      },
+      {
+        "text": "$ file -t Rafah.tar.xz",
+        "is_correct": false
+      },
+      {
+        "text": "$ file -c Rafah.tar.xz",
+        "is_correct": false
+      },
+      {
+        "text": "$ file -z Rafah.tar.xz",
+        "is_correct": true
+      }
     ]
   }
 ]
